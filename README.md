@@ -18,13 +18,18 @@
 
 ## 📌 Overview
 
-LFI Hunter
+OBurrow is a Local File Inclusion (LFI) hunter for authorised web application testing. It probes path-traversal vectors with multiple encodings and filter-evasion techniques, compares responses and uses diffing to confirm inclusions. Findings are logged and can be reported, with a fuzzing mode to broaden coverage.
 
 ---
 
 ## ✨ Features
 
-- OBurrow v1.1.0 — Local File Inclusion hunter (traversal, encodings, wrappers)
+- Path-traversal LFI scanning across parameters
+- Multiple payload encodings and filter-evasion variants
+- Response diffing to confirm successful inclusion
+- Concurrent scanning with a thread pool
+- Fuzzing mode for broader parameter coverage
+- Logging and report generation of findings
 
 ---
 
@@ -39,6 +44,7 @@ LFI Hunter
 
 ```bash
 ./OBurrow
+./OBurrow --help
 ```
 
 ---
