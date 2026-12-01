@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "oburrow"
+version = "1.1.0"
+description = "Interactive Local File Inclusion (LFI) hunter: path traversal, encodings and PHP wrappers, threaded scanning with diff mode, and TXT/JSON/HTML reports"
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "GPL-3.0" }
+authors = [{ name = "Khaled.s.Haddad" }]
+
+[project.optional-dependencies]
+requests = ["requests"]
+
+[project.urls]
+Homepage = "https://owlsec.org"
+
+[project.scripts]
+OBurrow = "oburrow.cli:main"
+
+[tool.setuptools]
+packages = ["oburrow"]
