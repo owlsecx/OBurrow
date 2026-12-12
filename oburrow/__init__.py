@@ -4,7 +4,7 @@
 # ║                                                              ║
 # ║   Author  : khaled.s.haddad                                  ║
 # ║   Website : owlsec.org                                       ║
-# ║   Version : 1.1.0  (Professional Edition)                      ║
+# ║   Version : 1.0  (Professional Edition)                        ║
 # ╚══════════════════════════════════════════════════════════════╝
 #
 # DISCLAIMER: This tool is intended for authorized security testing

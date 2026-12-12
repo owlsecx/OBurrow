@@ -2,7 +2,7 @@ from __future__ import annotations
 
 import sys
 
-__version__ = "1.1.0"
+__version__ = "1.0"
 TOOL_NAME = "OBurrow"
 DEV = "khaled.s.haddad"
 SITE = "owlsec.org"

@@ -13,7 +13,7 @@ Path traversal · Encodings · PHP wrappers · Threaded scanning · TXT/JSON/HTM
 </p>
 
 <p align="center">
-  <a href="https://github.com/owlsecx/OBurrow/releases/tag/v1.1.0"><b>⬇️ Download v1.1.0</b></a> ·
+  <a href="https://github.com/owlsecx/OBurrow/releases/tag/v1.0"><b>⬇️ Download v1.0</b></a> ·
   <a href="https://owlsec.org"><b>owlsec.org</b></a>
 </p>
 
@@ -83,7 +83,7 @@ actually returned a file — then writes the report. That is OBurrow.
 ## 📥 Install / Download
 
 **Prebuilt Linux x86-64 binary** — download `OBurrow` from the
-[v1.1.0 release](https://github.com/owlsecx/OBurrow/releases/tag/v1.1.0):
+[v1.0 release](https://github.com/owlsecx/OBurrow/releases/tag/v1.0):
 
 ```bash
 chmod +x OBurrow

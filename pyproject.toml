@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "oburrow"
-version = "1.1.0"
+version = "1.0"
 description = "Interactive Local File Inclusion (LFI) hunter: path traversal, encodings and PHP wrappers, threaded scanning with diff mode, and TXT/JSON/HTML reports"
 readme = "README.md"
 requires-python = ">=3.8"
