@@ -19,8 +19,7 @@ Path traversal · Encodings · PHP wrappers · Threaded scanning · TXT/JSON/HTM
 
 ---
 
-> ⚠️ **AUTHORISED TESTING ONLY** — Use OBurrow only against systems you own or
-> have explicit written permission to test. Unauthorised use is illegal.
+> ⚠️ **AUTHORISED USE ONLY** — Use OBurrow only against systems you own or have explicit written permission to test. Unauthorised use is illegal.
 
 ---
 
